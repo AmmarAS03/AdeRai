@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 770" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How memory works in AdeRai"><defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#101113"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1f33ff"/></marker>
+</defs>
+<rect x="0" y="0" width="1080" height="770" rx="0" fill="#e9eaeb"/>
+<rect x="400" y="36" width="280" height="84" rx="6" fill="#101113"/>
+<text x="540" y="74" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Coach</text>
+<text x="540" y="100" font-size="14" font-weight="500" fill="#b4b8bc" text-anchor="middle">one agent, 8 tools</text>
+<path d="M400 78 H130 V266" fill="none" stroke="#101113" stroke-width="2" marker-end="url(#k)"/>
+<text x="146" y="150" font-size="16" font-weight="700" fill="#101113" text-anchor="start">Saved by code</text>
+<text x="146" y="172" font-size="14" font-weight="500" fill="#474b52" text-anchor="start">every message, automatically</text>
+<path d="M680 78 H950 V266" fill="none" stroke="#101113" stroke-width="2" marker-end="url(#k)"/>
+<text x="934" y="150" font-size="16" font-weight="700" fill="#101113" text-anchor="end">Written by tool</text>
+<text x="934" y="172" font-size="14" font-weight="500" fill="#474b52" text-anchor="end">remember, correct, delete</text>
+<rect x="410" y="176" width="260" height="62" rx="6" fill="#fff" stroke="#1f33ff"/>
+<text x="540" y="203" font-size="18" font-weight="700" fill="#1f33ff" text-anchor="middle">Gather</text>
+<text x="540" y="225" font-size="14" font-weight="500" fill="#474b52" text-anchor="middle">facts, before every reply</text>
+<path d="M540 176 V124" fill="none" stroke="#1f33ff" stroke-width="2" marker-end="url(#b)"/>
+<path d="M540 270 V242" fill="none" stroke="#1f33ff" stroke-width="2" marker-end="url(#b)"/>
+<rect x="40" y="270" width="1000" height="340" rx="6" fill="#fff"/>
+<text x="540" y="303" font-size="18" font-weight="700" fill="#101113" text-anchor="middle">Postgres (Supabase)</text>
+<rect x="64" y="322" width="300" height="264" rx="6" fill="#e9eaeb"/>
+<text x="84" y="354" font-size="20" font-weight="700" fill="#101113" text-anchor="start">Episodes</text>
+<text x="84" y="377" font-size="14" font-weight="500" fill="#474b52" text-anchor="start">what was said, searchable</text>
+<rect x="84" y="396" width="260" height="36" rx="4" fill="#fff"/>
+<text x="96" y="419" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">you: knee hurts on descents</text>
+<rect x="84" y="441" width="260" height="36" rx="4" fill="#fff"/>
+<text x="96" y="464" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">coach: swapped to easy spin</text>
+<rect x="84" y="486" width="260" height="36" rx="4" fill="#fff"/>
+<text x="96" y="509" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">you: no training on Fridays</text>
+<rect x="84" y="531" width="260" height="36" rx="4" fill="#fff"/>
+<text x="96" y="554" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">coach: moved it to Saturday</text>
+<rect x="388" y="322" width="304" height="264" rx="6" fill="#e9eaeb"/>
+<text x="408" y="354" font-size="20" font-weight="700" fill="#101113" text-anchor="start">Facts</text>
+<text x="408" y="377" font-size="14" font-weight="500" fill="#474b52" text-anchor="start">exact, never recalled by the model</text>
+<rect x="408" y="396" width="264" height="36" rx="4" fill="#fff"/>
+<text x="420" y="419" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">plan and calendar</text>
+<rect x="408" y="441" width="264" height="36" rx="4" fill="#fff"/>
+<text x="420" y="464" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">rides, runs, lifted sets</text>
+<rect x="408" y="486" width="264" height="36" rx="4" fill="#fff"/>
+<text x="420" y="509" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">sleep, HRV, heart rate</text>
+<rect x="408" y="531" width="264" height="36" rx="4" fill="#fff"/>
+<text x="420" y="554" font-size="13" font-weight="500" fill="#101113" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">goals and dates</text>
+<rect x="716" y="322" width="300" height="264" rx="6" fill="#dfe2ff"/>
+<text x="736" y="354" font-size="20" font-weight="700" fill="#101113" text-anchor="start">Notes</text>
+<text x="736" y="377" font-size="14" font-weight="500" fill="#474b52" text-anchor="start">what it knows about you</text>
+<rect x="736" y="396" width="260" height="171" rx="4" fill="#fff"/>
+<text x="748" y="419" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">/memories</text>
+<text x="748" y="441" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  memory.md      index</text>
+<text x="748" y="463" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  profile.md</text>
+<text x="748" y="485" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  health.md</text>
+<text x="748" y="507" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  equipment.md</text>
+<text x="748" y="529" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  preferences/training.md</text>
+<text x="748" y="551" font-size="13" fill="#101113" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">  projects/gran-fondo.md</text>
+<rect x="400" y="660" width="280" height="74" rx="6" fill="#1f33ff"/>
+<text x="540" y="692" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Dreaming</text>
+<text x="540" y="716" font-size="14" font-weight="500" fill="#fff" text-anchor="middle">runs after a quiet half hour</text>
+<path d="M214 586 V697 H396" fill="none" stroke="#1f33ff" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<text x="230" y="652" font-size="14" font-weight="500" fill="#474b52" text-anchor="start">reads past chats</text>
+<path d="M680 697 H866 V590" fill="none" stroke="#1f33ff" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<text x="850" y="652" font-size="14" font-weight="500" fill="#474b52" text-anchor="end">adds, merges, corrects</text>
+</svg>
